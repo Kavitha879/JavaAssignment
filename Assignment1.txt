@@ -10,16 +10,16 @@ public class Asciiprogram {
 		
 		char alpha2='a';
 		int num2=alpha2;
-		System.out.println("ASCII value of A = "+num2);
+		System.out.println("ASCII value of a = "+num2);
 		
 		char alpha3='0';
 		int num3=alpha3;
-		System.out.println("ASCII value of A = "+num3);
+		System.out.println("ASCII value of 0 = "+num3);
 		
 		
 		char alpha4='@';
 		int num4=alpha4;
-		System.out.println("ASCII value of A = "+num4);
+		System.out.println("ASCII value of @ = "+num4);
 		
 		
 
