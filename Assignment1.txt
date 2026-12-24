@@ -1,0 +1,35 @@
+package javaassignment;
+
+public class Asciiprogram {
+
+	public static void main(String[] args) 
+	{
+		char alpha = 'A';
+		int num = alpha;
+		System.out.println("ASCII value of A = " +num);
+		
+		char alpha2='a';
+		int num2=alpha2;
+		System.out.println("ASCII value of A = "+num2);
+		
+		char alpha3='0';
+		int num3=alpha3;
+		System.out.println("ASCII value of A = "+num3);
+		
+		
+		char alpha4='@';
+		int num4=alpha4;
+		System.out.println("ASCII value of A = "+num4);
+		
+		
+
+	}
+
+}
+
+
+output:
+ASCII value of A = 65
+ASCII value of A = 97
+ASCII value of A = 48
+ASCII value of A = 64
