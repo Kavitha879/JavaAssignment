@@ -1,0 +1,31 @@
+1) create below pattern using 1 for loop
+*****
+*****
+*****
+package javaassignment;
+
+public class loopstar {
+
+	public static void main(String[] args) 
+	{
+		 int rows = 3;
+	        int cols = 5;
+
+	        for (int i = 1; i <= rows * cols; i++)
+	        {
+	        	System.out.print("*");
+	        	
+	        	if(i % cols ==0)
+	        	{
+	        		System.out.println();
+	        	}
+	        }
+		
+	}
+
+}
+
+ output:
+*****
+*****
+*****

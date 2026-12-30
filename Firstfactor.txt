@@ -1,0 +1,27 @@
+3.solve below using for and break Find the first factor of 36 greater than 5 and stop the loop.
+
+package javaassignment;
+
+public class Firstfactor {
+
+	public static void main(String[] args) 
+	{
+		int num = 36;
+		
+		for(int i =6;i<=num; i++)
+		{
+			if(num % i ==0)
+			{
+				System.out.println("The first factor of 36 greater than 5 is :"+ i);
+				break;
+			}
+		}
+		
+
+	}
+
+}
+
+
+output:
+The first factor of 36 greater than 5 is :6
